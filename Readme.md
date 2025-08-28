@@ -11,7 +11,7 @@
 1. Clone the repository
 
 ```bash
-git clone https://github.com/DevKrishnasai/realtime-chat-app.git
+git clone https://github.com/VvekKrishna/Chat-Connect.git
 ```
 
 2. run the docker-compose file
